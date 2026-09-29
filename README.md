@@ -149,3 +149,7 @@ public-solution/                 # Reference frontend solution
 PROMPT-frontend.md               # Prompt for AI coding agent
 ARCHITECTURE.md                  # Service architecture diagram
 ```
+
+## License
+
+Apache-2.0, the same as [teob-ts](https://github.com/teob-cc/teob-ts). See [LICENSE](LICENSE).
