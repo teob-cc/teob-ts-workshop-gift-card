@@ -6,7 +6,7 @@ Pure functions all the way: `decide()` for commands, `evolve()` for read models,
 
 ## Prerequisites
 
-- **Node.js** 20+ (`node -v`)
+- **Node.js** 20.19+ or 22.12+ (`node -v`)
 - A code editor with TypeScript support
 
 ## Setup
