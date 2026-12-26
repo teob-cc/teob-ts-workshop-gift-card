@@ -17,7 +17,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^1.13.0",
-    "@lambda-house/teob-ts": "^0.1.0",
+    "@lambda-house/teob-ts": "^0.4.3",
     "hono": "^4.7.0"
   },
   "devDependencies": {
